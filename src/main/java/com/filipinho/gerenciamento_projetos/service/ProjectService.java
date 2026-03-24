@@ -3,7 +3,11 @@ package com.filipinho.gerenciamento_projetos.service;
 import com.filipinho.gerenciamento_projetos.entity.ProjectEntity;
 import com.filipinho.gerenciamento_projetos.repository.ProjectRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 
 import java.util.List;
 import java.util.Optional;
@@ -37,5 +41,6 @@ public class ProjectService {
         project.setEndDate(projectEntity.getEndDate());
         return projectRepository.save(project);
     }
+
 
 }

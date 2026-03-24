@@ -40,4 +40,10 @@ public class ProjectController {
         return ResponseEntity.status(204).build();
     }
 
+    @PutMapping("/{id}")
+    public ResponseEntity<ProjectEntity> update(@PathVariable Long id, @RequestBody ProjectEntity projectEntity){
+        ProjectEntity entity = projectService.update(id, projectEntity);
+        return ResponseEntity.ok(entity);
+    }
+
 }
